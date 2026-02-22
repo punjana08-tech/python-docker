@@ -1,0 +1,4 @@
+services:
+  hello-python:
+    build: .
+    container_name: hello_python_container
